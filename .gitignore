@@ -1,0 +1,82 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Environment variables & credentials (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Keys, certificates & secret files
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*credentials*.json
+*service-account*.json
+*serviceAccount*.json
+secrets/
+.secrets/
+.npmrc
+.pypirc
+
+# Local databases, storage & user uploads
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+.local_storage/
+uploads/
+public/uploads/
+storage/
+backups/
+*.dump
+*.archive.gz
+tmp/
+temp/
+
+# Build, cache & test outputs
+dist/
+build/
+out/
+.next/
+.turbo/
+.cache/
+coverage/
+*.tsbuildinfo
+test-results/
+playwright-report/
+.playwright-cli/
+
+# Deployment & IDE/OS artifacts
+.vercel/
+.netlify/
+.aistudio/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+bun-debug.log*
+# Internal AI prompts & handoff docs (keep public architecture/ADR docs)
+docs/planning/00_README-HANDOFF-ORDER.md
+docs/planning/01_ecommerce-marketplace-PROMPTS.md
+
+# Leftover AI Studio export assets
+public/assets/aistudio/
